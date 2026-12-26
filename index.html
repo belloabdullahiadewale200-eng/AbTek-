@@ -157,6 +157,35 @@ footer{background:#141414;color:#fff;text-align:center;padding:25px 15px;font-si
 <section id="products">
 <div class="container">
 <div class="section-title"><small style="color:#C2410C;letter-spacing:2px;font-weight:800">OUR OFFERINGS</small><h2>Featured Goods <span>&</span> Import Categories</h2><p>Browse our ready-to-ship inventory or reach out to us to source any specific product you need from overseas suppliers.</p></div>
+<!-- 1688 SEARCH BOX -->
+<div style="background:#fff; padding:20px; border-radius:15px; margin:20px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.1)">
+  <h2 style="color:#111;">🔍 Search 1688 & Get Price</h2>
+  <p>Paste 1688 link or type product name</p>
+
+  <input id="link1688" type="text" placeholder="Paste 1688 link or type e.g. baby shoes" style="width:100%; padding:14px; border:1px solid #ddd; border-radius:10px; font-size:16px; margin-bottom:10px;">
+
+  <button onclick="search1688()" style="width:100%; padding:14px; background:#ff6a00; color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:bold;">Search on 1688</button>
+
+  <button onclick="sendWhatsApp()" style="width:100%; padding:14px; background:#25D366; color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:bold; margin-top:10px;">Get Price on WhatsApp</button>
+</div>
+
+<script>
+function search1688(){
+  var v = document.getElementById('link1688').value.trim();
+  if(!v){ alert('Please paste link or type product name'); return; }
+  if(v.includes('1688.com')){
+    window.open(v, '_blank');
+  } else {
+    window.open('https://s.1688.com/selloffer/offer_search.htm?keywords=' + encodeURIComponent(v), '_blank');
+  }
+}
+function sendWhatsApp(){
+  var v = document.getElementById('link1688').value.trim();
+  if(!v){ alert('Please paste link or type product name'); return; }
+  var msg = 'Hello AbTek, I want price for this 1688 product: ' + v;
+  window.open('https://wa.me/2348131281589?text=' + encodeURIComponent(msg), '_blank');
+}
+</script>
 <div class="grid">
 <div class="card"><img src="smart-gadgets.jpg" alt="Smart Gadgets & Tech" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">In Stock</span><h3 style="margin-top:10px">Smart Gadgets & Tech</h3><p>Smartwatches, wireless earbuds, chargers, and durable everyday electronics.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20Smart%20Gadgets">Inquire Price</a></div></div>
 <div class="card"><img src="home-living.jpg" alt="Home & Living Goods" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">Popular</span><h3 style="margin-top:10px">Home & Living Goods</h3><p>Modern kitchenware, organizers, lamps, and practical household essentials.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20Home%20%26%20Living%20Goods">Inquire Price</a></div></div>
