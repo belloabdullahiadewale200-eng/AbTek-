@@ -2,31 +2,31 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AbTek | Shop Online & Import With Ease - Saki, Oyo State</title>
-<meta name="description" content="AbTek - Buy quality goods online and import from abroad. Fast, trusted delivery to Saki and all over Nigeria.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AbTek Mall | Shop Online & Import With Ease - Saki, Oyo State</title>
+<meta name="description" content="AbTek Mall - Buy quality goods online and import from abroad. Fast, trusted delivery to Saki and all over Nigeria.">
+<meta name="theme-color" content="#EA580C">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="logo.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-:root{--black:#141414;--orange:#EA580C;--orange2:#F97316;--orangeDark:#C2410C;--orangeSoft:#FFF0E6;--white:#ffffff}
-body{background:var(--orange);color:#111;line-height:1.6;overflow-x:hidden}
+:root{--black:#141414;--orange:#EA580C;--orange2:#F97316;--orangeDark:#C2410C;--orangeSoft:#FFF0E6}
+body{background:var(--orange);color:#111;line-height:1.6;overflow-x:hidden;padding-bottom:78px}
 a{text-decoration:none;color:inherit}
 .container{max-width:1100px;margin:auto;padding:0 20px}
-nav{background:var(--orange);color:#fff;position:sticky;top:0;z-index:100;padding:10px 0;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+nav{background:var(--orange);color:#fff;position:sticky;top:0;z-index:100;padding-top:calc(14px + env(safe-area-inset-top));padding-bottom:14px;box-shadow:0 2px 12px rgba(0,0,0,.15)}
 .nav-flex{display:flex;justify-content:space-between;align-items:center;position:relative}
 .logo-wrap{display:flex;align-items:center;gap:10px}
-.logo-img{width:44px;height:44px;object-fit:cover;border-radius:50%;background:#fff;padding:2px;border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-.logo{font-size:28px;font-weight:900;letter-spacing:1px;color:#fff;white-space:nowrap}
-.logo span{color:#141414}
-.nav-right{display:flex;align-items:center;gap:18px}
+.logo-img{width:44px;height:44px;object-fit:cover;border-radius:50%;background:#fff;padding:2px;border:2px solid #fff}
+.logo{font-size:22px;font-weight:900;color:#fff;white-space:nowrap}
+.nav-right{display:flex;align-items:center;gap:14px}
 .nav-links{display:flex;gap:22px;font-weight:700;font-size:14px}
 .nav-links a{color:#fff;white-space:nowrap}
-.nav-links a:hover{color:#141414}
-.cta-btn{background:#141414;color:#fff;padding:11px 20px;border-radius:30px;font-weight:800;font-size:14px;white-space:nowrap;flex-shrink:0}
-.cta-btn:hover{background:#fff;color:#111}
-.mobile-menu{display:none;font-size:28px;cursor:pointer;color:#fff;background:none;border:none;line-height:1}
-.hero{background:linear-gradient(180deg,#F97316 0%,#EA580C 50%,#C2410C 100%);color:#fff;padding:70px 0 80px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:520px;height:520px;background-image:url('logo.png');background-size:contain;background-repeat:no-repeat;background-position:center;opacity:0.12;pointer-events:none}
-.hero .container{position:relative;z-index:1}
+.cta-btn{background:#141414;color:#fff;padding:11px 20px;border-radius:30px;font-weight:800;font-size:14px;white-space:nowrap}
+.mobile-menu{display:none;font-size:28px;cursor:pointer;color:#fff;background:none;border:none;padding:6px}
+.hero{background:linear-gradient(180deg,#F97316 0%,#EA580C 50%,#C2410C 100%);color:#fff;padding:50px 0 40px;position:relative;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
 .hero h1{font-size:48px;line-height:1.05;margin-bottom:15px}
 .hero h1 span{color:#141414}
@@ -34,75 +34,67 @@ nav{background:var(--orange);color:#fff;position:sticky;top:0;z-index:100;paddin
 .hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
 .btn-white{background:#fff;color:#111;padding:14px 24px;border-radius:30px;font-weight:800}
 .btn-black{background:#141414;color:#fff;padding:14px 24px;border-radius:30px;font-weight:800;border:2px solid #fff}
+.btn-order-big{display:block;text-align:center;background:#141414;color:#fff;padding:16px;border-radius:14px;font-weight:800;font-size:17px;margin-top:14px;width:100%}
 .hero-card{background:#fff;color:#111;border-radius:20px;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
-.hero-card h3{margin-bottom:12px}
 .hero-card ul{list-style:none}
 .hero-card li{padding:8px 0;border-bottom:1px solid #eee;font-size:15px}
 .hero-card li b{color:var(--orange)}
 .badge{display:inline-block;background:#fff;color:#9A3412;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:800;margin-bottom:14px}
-section{padding:60px 0}
-.section-title{text-align:center;margin-bottom:35px}
+section{padding:50px 0}
+.section-title{text-align:center;margin-bottom:25px}
 .section-title h2{font-size:32px}
 .section-title p{color:#666;max-width:600px;margin:10px auto 0}
 .section-title span{color:var(--orange)}
 #products{background:#fff}
+.cat-bar{display:flex;gap:10px;overflow-x:auto;padding:5px 2px 15px;scrollbar-width:none}
+.cat-bar::-webkit-scrollbar{display:none}
+.cat-btn{flex-shrink:0;background:#FFF0E6;border:1px solid #FFD9BE;padding:10px 18px;border-radius:30px;font-weight:800;font-size:14px;cursor:pointer}
+.cat-btn.active{background:#EA580C;color:#fff;border-color:#EA580C}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .card{background:#fff;border:1px solid #FFE0CC;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.06)}
 .card-img{width:100%;height:180px;object-fit:cover;display:block}
 .card-body{padding:20px}
-.card-body h3{margin-bottom:8px}
 .card-body p{color:#666;font-size:14px;margin-bottom:14px}
-.price{font-weight:900;font-size:18px;color:var(--orange)}
 .order-btn{display:block;text-align:center;background:#141414;color:#fff;padding:11px;border-radius:10px;margin-top:12px;font-weight:700}
-.order-btn:hover{background:var(--orange)}
 .toys-section{background:#141414;padding:40px 0 50px}
 .toys-box{position:relative;border-radius:18px;overflow:hidden}
 .toys-box img{width:100%;display:block;border-radius:18px}
-.saki-badge{position:absolute;right:15px;bottom:15px;background:#EA580C;color:#fff;padding:12px 16px;border-radius:12px;text-align:left}
-.saki-badge small{font-size:10px;letter-spacing:2px;opacity:.9}
-.saki-badge b{font-size:15px;display:block}
-.about{background:linear-gradient(180deg,#EA580C,#C2410C);color:#fff;position:relative;overflow:hidden}
-.about::before{content:"";position:absolute;bottom:-80px;right:-40px;width:360px;height:360px;background-image:url('logo.png');background-size:contain;background-repeat:no-repeat;background-position:center;opacity:0.08;pointer-events:none}
-.about .container{position:relative;z-index:1}
+.saki-badge{position:absolute;right:15px;bottom:15px;background:#EA580C;color:#fff;padding:12px 16px;border-radius:12px}
+.about{background:linear-gradient(180deg,#EA580C,#C2410C);color:#fff}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
 .about-grid h2{font-size:32px;margin-bottom:15px}
-.about-grid p{opacity:.95;margin-bottom:12px}
 .stats{display:flex;gap:15px;margin-top:20px}
 .stat{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);padding:16px;border-radius:14px;flex:1;text-align:center}
-.stat b{font-size:24px;color:#fff;display:block}
+.stat b{font-size:24px;display:block}
 #testimonials{background:#fff}
 .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .testi{background:var(--orangeSoft);padding:22px;border-radius:18px;border-left:4px solid var(--orange)}
 .testi p{font-style:italic;margin-bottom:12px}
-.testi b{color:#111}
-.testi small{color:var(--orange);font-weight:700}
+.testi h3{font-style:normal;margin-bottom:8px;color:#111}
 #contact{background:linear-gradient(180deg,#F97316,#EA580C)}
 #contact .section-title h2{color:#fff}
-#contact .section-title p{color:#fff;opacity:.9}
-#contact .section-title span{color:#141414}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
 .contact-box{background:#fff;padding:25px;border-radius:18px}
-.contact-box h3{margin-bottom:12px}
-.contact-box p{margin-bottom:10px}
 input,textarea,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:10px;margin-bottom:12px;font-size:15px}
 .submit-btn{background:var(--orange);color:#fff;border:none;padding:14px;width:100%;border-radius:10px;font-weight:800;font-size:16px;cursor:pointer}
-footer{background:#141414;color:#fff;text-align:center;padding:25px 15px;font-size:14px}
+footer{background:#141414;color:#fff;text-align:center;padding:25px 15px 100px;font-size:14px}
 .footer-logo{width:60px;height:60px;border-radius:50%;background:#fff;padding:3px;margin-bottom:10px;object-fit:cover}
-.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 10px 25px rgba(0,0,0,.3);z-index:999}
-.whatsapp-float::after{content:"Chat on WhatsApp";position:absolute;right:70px;white-space:nowrap;background:#111;color:#fff;padding:8px 12px;border-radius:20px;font-size:13px}
+.whatsapp-float{position:fixed;bottom:95px;right:18px;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 10px 25px rgba(0,0,0,.3);z-index:999}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 5px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -3px 20px rgba(0,0,0,.12);z-index:1000;border-top:1px solid #eee}
+.bottom-nav a{display:flex;flex-direction:column;align-items:center;font-size:11px;font-weight:700;color:#666;gap:2px;flex:1;text-align:center}
+.bottom-nav a span{font-size:22px}
+.bottom-nav a.active{color:#EA580C}
+.install-banner{display:none;background:#141414;color:#fff;padding:12px 16px;border-radius:12px;margin:15px 0;align-items:center;justify-content:space-between;gap:10px}
+.install-banner button{background:#EA580C;color:#fff;border:none;padding:10px 16px;border-radius:20px;font-weight:800}
 @media(max-width:768px){
-.nav-links{display:none;position:absolute;top:58px;left:0;right:0;background:#141414;flex-direction:column;gap:0;padding:10px 0;border-radius:0 0 16px 16px;box-shadow:0 15px 25px rgba(0,0,0,.3);z-index:101}
+.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#141414;flex-direction:column;padding:10px 0;border-radius:0 0 16px 16px;z-index:101}
 .nav-links.active{display:flex}
-.nav-links a{display:block;padding:14px 20px;border-bottom:1px solid #2a2a2a;font-size:16px;color:#fff}
-.nav-links a:last-child{border-bottom:none}
-.nav-links a:hover{background:#EA580C;color:#fff}
+.nav-links a{display:block;padding:14px 20px;border-bottom:1px solid #2a2a2a;font-size:16px}
 .mobile-menu{display:block}
-.cta-btn{padding:9px 14px;font-size:13px}
+.nav-right .cta-btn{display:none}
 .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
 .hero h1{font-size:36px}.grid,.testi-grid{grid-template-columns:1fr}
-.whatsapp-float::after{display:none}
-.logo-img{width:38px;height:38px}
-.hero::before{width:320px;height:320px}
+.logo-img{width:38px;height:38px}.logo{font-size:20px}
 }
 </style>
 </head>
@@ -110,22 +102,14 @@ footer{background:#141414;color:#fff;text-align:center;padding:25px 15px;font-si
 
 <nav>
 <div class="container nav-flex">
-<div class="logo-wrap">
-<img src="logo.png" alt="AbTek Logo" class="logo-img">
-<div class="logo">Ab<span>Tek</span></div>
-</div>
+<div class="logo-wrap"><img src="logo.png" alt="AbTek Mall Logo" class="logo-img"><div class="logo">AbTek Mall</div></div>
 <div class="nav-right">
 <div class="nav-links" id="navLinks">
-<a href="#home" onclick="closeMenu()">Home</a>
-<a href="#products" onclick="closeMenu()">Products</a>
-<a href="#about" onclick="closeMenu()">About</a>
-<a href="#testimonials" onclick="closeMenu()">Reviews</a>
-<a href="#contact" onclick="closeMenu()">Contact</a>
+<a href="#home" onclick="closeMenu()">Home</a><a href="#products" onclick="closeMenu()">Products</a><a href="#about" onclick="closeMenu()">About</a><a href="#testimonials" onclick="closeMenu()">Why Us</a><a href="#contact" onclick="closeMenu()">Contact</a>
 </div>
-<a class="cta-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20to%20make%20an%20order">Order Now</a>
+<a class="cta-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20make%20an%20order">Order Now</a>
 <button class="mobile-menu" onclick="toggleMenu()">☰</button>
-</div>
-</div>
+</div></div>
 </nav>
 
 <header id="home" class="hero">
@@ -133,150 +117,134 @@ footer{background:#141414;color:#fff;text-align:center;padding:25px 15px;font-si
 <div>
 <span class="badge">✦ TRUSTED ONLINE STORE • SAKI, OYO STATE</span>
 <h1>Shop Quality Goods.<br><span>Import Anything.</span><br>Delivered To You.</h1>
-<p>AbTek helps you buy quality products online in Nigeria and import goods from abroad — without stress. From gadgets to fashion, home essentials and more.</p>
-<div class="hero-buttons">
-<a class="btn-white" href="#products">🛍️ Shop Products</a>
-<a class="btn-black" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20to%20import%20a%20product">📦 Start Importation</a>
+<p>AbTek Mall helps you buy quality products online in Nigeria and import goods from abroad — without stress.</p>
+<div class="hero-buttons"><a class="btn-white" href="#products">🛍️ Shop Products</a><a class="btn-black" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20import%20a%20product">📦 Start Importation</a></div>
+<a class="btn-order-big" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20make%20an%20order">Order Now →</a>
+<div id="installBanner" class="install-banner"><span>📲 Install AbTek Mall App</span><button id="installBtn">Install</button></div>
+<p style="font-size:13px;margin-top:14px">📍 Saki, Oyo State • 🚚 Nationwide Delivery • ✅ Pay on Delivery (Selected Areas)</p>
 </div>
-<p style="font-size:13px;margin-top:18px">📍 Based in Saki, Oyo State • 🚚 Nationwide Delivery • ✅ Pay on Delivery (Selected Areas)</p>
-</div>
-<div class="hero-card">
-<h3>🔥 What We Do For You</h3>
-<ul>
-<li><b>✔</b> Online Shopping - Quality goods at good prices</li>
-<li><b>✔</b> Importation - We buy & ship from China, UK, USA, Turkey</li>
-<li><b>✔</b> Sourcing - Can't find it? We will find it for you</li>
-<li><b>✔</b> Fast Delivery - To Saki & all over Nigeria</li>
-<li><b>✔</b> Trusted Support - Chat with us on WhatsApp anytime</li>
-</ul>
-<a class="order-btn" href="https://wa.me/2348131281589">Chat With AbTek Now →</a>
-</div>
+<div class="hero-card"><h3>🔥 What We Do For You</h3><ul><li><b>✔</b> Online Shopping - Quality goods at good prices</li><li><b>✔</b> Importation - We buy & ship from China, UK, USA, Turkey</li><li><b>✔</b> Sourcing - Can't find it? We will find it for you</li><li><b>✔</b> Fast Delivery - To Saki & all over Nigeria</li><li><b>✔</b> Trusted Support - Chat on WhatsApp anytime</li></ul><a class="order-btn" href="https://wa.me/2348131281589">Chat With AbTek Mall Now →</a></div>
 </div>
 </header>
 
 <section id="products">
 <div class="container">
-<div class="section-title"><small style="color:#C2410C;letter-spacing:2px;font-weight:800">OUR OFFERINGS</small><h2>Featured Goods <span>&</span> Import Categories</h2><p>Browse our ready-to-ship inventory or reach out to us to source any specific product you need from overseas suppliers.</p></div>
-<!-- 1688 SEARCH BOX -->
-<div style="background:#fff; padding:20px; border-radius:15px; margin:20px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.1)">
-  <h2 style="color:#111;">🔍 Search 1688 & Get Price</h2>
-  <p>Paste 1688 link or type product name</p>
+<div class="section-title"><small style="color:#C2410C;letter-spacing:2px;font-weight:800">OUR OFFERINGS</small><h2>Featured Goods <span>&</span> Import Categories</h2><p>Tap a category to filter, or search any store below.</p></div>
 
-  <input id="link1688" type="text" placeholder="Paste 1688 link or type e.g. baby shoes" style="width:100%; padding:14px; border:1px solid #ddd; border-radius:10px; font-size:16px; margin-bottom:10px;">
-
-  <button onclick="search1688()" style="width:100%; padding:14px; background:#ff6a00; color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:bold;">Search on 1688</button>
-
-  <button onclick="sendWhatsApp()" style="width:100%; padding:14px; background:#25D366; color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:bold; margin-top:10px;">Get Price on WhatsApp</button>
+<div class="cat-bar" id="catBar">
+<button class="cat-btn active" onclick="filterCat('all',this)">All</button>
+<button class="cat-btn" onclick="filterCat('gadgets',this)">📱 Gadgets</button>
+<button class="cat-btn" onclick="filterCat('fashion',this)">👗 Fashion</button>
+<button class="cat-btn" onclick="filterCat('home',this)">🏠 Home</button>
+<button class="cat-btn" onclick="filterCat('toys',this)">🧸 Toys</button>
+<button class="cat-btn" onclick="filterCat('import',this)">📦 Import</button>
 </div>
 
-<script>
-function search1688(){
-  var v = document.getElementById('link1688').value.trim();
-  if(!v){ alert('Please paste link or type product name'); return; }
-  if(v.includes('1688.com')){
-    window.open(v, '_blank');
-  } else {
-    window.open('https://s.1688.com/selloffer/offer_search.htm?keywords=' + encodeURIComponent(v), '_blank');
-  }
-}
-function sendWhatsApp(){
-  var v = document.getElementById('link1688').value.trim();
-  if(!v){ alert('Please paste link or type product name'); return; }
-  var msg = 'Hello AbTek, I want price for this 1688 product: ' + v;
-  window.open('https://wa.me/2348131281589?text=' + encodeURIComponent(msg), '_blank');
-}
-</script>
-<div class="grid">
-<div class="card"><img src="smart-gadgets.jpg" alt="Smart Gadgets & Tech" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">In Stock</span><h3 style="margin-top:10px">Smart Gadgets & Tech</h3><p>Smartwatches, wireless earbuds, chargers, and durable everyday electronics.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20Smart%20Gadgets">Inquire Price</a></div></div>
-<div class="card"><img src="home-living.jpg" alt="Home & Living Goods" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">Popular</span><h3 style="margin-top:10px">Home & Living Goods</h3><p>Modern kitchenware, organizers, lamps, and practical household essentials.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20Home%20%26%20Living%20Goods">Inquire Price</a></div></div>
-<div class="card"><img src="fashion.jpg" alt="Fashion & Lifestyle" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">Trending</span><h3 style="margin-top:10px">Fashion & Lifestyle</h3><p>Quality bags, footwear, wristwatches, and curated fashion pieces imported directly.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20Fashion%20items">Inquire Price</a></div></div>
-<div class="card"><img src="custom-import.jpg" alt="Custom Importation" class="card-img"><div class="card-body"><span style="font-size:11px;background:#EA580C;color:#fff;padding:4px 9px;border-radius:20px">Import Service</span><h3 style="margin-top:10px">Custom Importation</h3><p>Need wholesale stock or a personal item? Send us the link or photo and we'll import it for you.</p><a class="order-btn" style="background:#EA580C" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20to%20import%20a%20product.%20Please%20give%20me%20a%20quote">Request Quote</a></div></div>
+<div id="search1688Box" style="background:#fff; padding:20px; border-radius:15px; margin:5px 0 20px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,0.1); border:1px solid #FFE0CC;">
+<h2 style="color:#111;">🔍 Search Any Store & Get Price</h2>
+<p>Copy link from <b>1688, Alibaba, AliExpress, Taobao, Pinduoduo, Shein, Temu, Amazon, Jumia</b> or any app — paste it here</p>
+<select id="storeSelect" style="background:#FFF0E6; font-weight:700;">
+<option value="1688">1688</option>
+<option value="alibaba">Alibaba</option>
+<option value="aliexpress">AliExpress</option>
+<option value="taobao">Taobao</option>
+<option value="pinduoduo">Pinduoduo</option>
+<option value="shein">Shein</option>
+<option value="temu">Temu</option>
+<option value="amazon">Amazon</option>
+<option value="jumia">Jumia</option>
+</select>
+<input id="link1688" type="text" placeholder="Paste ANY link OR type product name e.g. baby shoes">
+<button onclick="searchUniversal()" style="width:100%; padding:14px; background:#ff6a00; color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:bold;">Search This Store</button>
+
+<div style="margin-top:15px; background:#FFF0E6; padding:14px; border-radius:12px; text-align:center; border:1px dashed #EA580C;">
+<h3 style="font-size:16px; color:#111;">📸 Search By Photo</h3>
+<p style="font-size:13px; color:#666;">No link? Upload screenshot / photo of the product</p>
+<input type="file" id="photoInput" accept="image/*" onchange="previewPhoto(this)" style="display:none;">
+<button onclick="document.getElementById('photoInput').click()" style="width:100%; padding:13px; background:#141414; color:#fff; border:none; border-radius:10px; font-weight:800;">📷 Choose Photo / Screenshot</button>
+<img id="photoPreview" style="display:none; width:100%; max-height:220px; object-fit:cover; border-radius:10px; margin-top:12px;">
+<div id="photoActions" style="display:none;">
+<button onclick="searchPhotoLens()" style="width:100%; padding:13px; background:#fff; color:#111; border:2px solid #141414; border-radius:10px; font-weight:800; margin-top:10px;">🔍 Search This Photo on Google Lens</button>
+<button onclick="sendPhotoWhatsApp()" style="width:100%; padding:13px; background:#25D366; color:#fff; border:none; border-radius:10px; font-weight:800; margin-top:10px;">💬 Send This Photo to AbTek Mall on WhatsApp</button>
+<p style="font-size:12px; color:#666; margin-top:8px;">WhatsApp will open — just tap 📎 Attach and select the same photo to send it to us. We will find the price for you.</p>
+</div>
+</div>
+
+<button onclick="sendWhatsApp()" style="width:100%; padding:14px; background:#25D366; color:#fff; border:none; border-radius:10px; font-size:16px; font-weight:bold; margin-top:12px;">Get Price on WhatsApp</button>
+
+<div style="margin-top:20px; background:#FFF7ED; padding:16px; border-radius:12px; text-align:left;">
+<h3 style="font-size:16px;">💱 Naira Price Calculator (Any Store)</h3>
+<p style="font-size:13px; color:#666;">Paste price you see in the app, we convert to Naira.</p>
+<label style="font-size:13px; font-weight:700;">Price in that app (e.g. ¥45 or $10)</label>
+<input id="yuanPrice" type="number" placeholder="e.g. 45" oninput="calcNaira()">
+<label style="font-size:13px; font-weight:700;">Rate (₦ per 1) - change it for $ / ¥</label>
+<input id="rate" type="number" value="260" oninput="calcNaira()">
+<label style="font-size:13px; font-weight:700;">Shipping to Nigeria (₦) - estimate</label>
+<input id="shipping" type="number" value="5000" oninput="calcNaira()">
+<div id="nairaResult" style="background:#141414; color:#fff; padding:14px; border-radius:10px; font-weight:800; text-align:center; margin-top:6px;">Enter price to see Naira price</div>
+<button onclick="sendCalcWhatsApp()" style="width:100%; padding:13px; background:#EA580C; color:#fff; border:none; border-radius:10px; font-weight:800; margin-top:10px;">Send This Price to AbTek Mall on WhatsApp</button>
+<p style="font-size:11px; color:#888; margin-top:6px;">* Final price may change slightly based on weight & dollar rate. We confirm on WhatsApp.</p>
+</div>
+</div>
+
+<div class="grid" id="productGrid">
+<div class="card" data-cat="gadgets"><img loading="lazy" src="smart-gadgets.jpg" alt="Smart Gadgets" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">In Stock</span><h3 style="margin-top:10px">Smart Gadgets & Tech</h3><p>Smartwatches, earbuds, chargers, everyday electronics.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20Smart%20Gadgets">Inquire Price</a></div></div>
+<div class="card" data-cat="home"><img loading="lazy" src="home-living.jpg" alt="Home" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">Popular</span><h3 style="margin-top:10px">Home & Living Goods</h3><p>Kitchenware, organizers, lamps, household essentials.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20Home%20Goods">Inquire Price</a></div></div>
+<div class="card" data-cat="fashion"><img loading="lazy" src="fashion.jpg" alt="Fashion" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">Trending</span><h3 style="margin-top:10px">Fashion & Lifestyle</h3><p>Bags, footwear, wristwatches, curated fashion pieces.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20Fashion%20items">Inquire Price</a></div></div>
+<div class="card" data-cat="import"><img loading="lazy" src="custom-import.jpg" alt="Import" class="card-img"><div class="card-body"><span style="font-size:11px;background:#EA580C;color:#fff;padding:4px 9px;border-radius:20px">Import Service</span><h3 style="margin-top:10px">Custom Importation</h3><p>Send link or photo and we'll import it for you.</p><a class="order-btn" style="background:#EA580C" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20import%20a%20product">Request Quote</a></div></div>
+<div class="card" data-cat="toys"><img loading="lazy" src="toys.jpg" alt="Toys" class="card-img"><div class="card-body"><span style="font-size:11px;background:#141414;color:#FFB84D;padding:4px 9px;border-radius:20px">Kids</span><h3 style="margin-top:10px">Toys & Collectibles</h3><p>Toys, collectibles & kids goods on request.</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20Toys">Order Toys</a></div></div>
 </div>
 </div>
 </section>
 
 <section class="toys-section">
-<div class="container">
-<div class="toys-box">
-<img src="toys.jpg" alt="Toys and Collectibles">
-<div class="saki-badge"><small>BASED IN</small><b>Saki, Oyo State</b></div>
-</div>
-<p style="color:#fff;text-align:center;margin-top:15px">Toys, Collectibles & Kids Goods — Also Available On Request</p>
-<div style="text-align:center;margin-top:12px"><a class="cta-btn" style="background:#EA580C" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20Toys%20%26%20Collectibles">Order Toys On WhatsApp →</a></div>
-</div>
+<div class="container"><div class="toys-box"><img loading="lazy" src="toys.jpg" alt="Toys"><div class="saki-badge"><small>BASED IN</small><b>Saki, Oyo State</b></div></div><p style="color:#fff;text-align:center;margin-top:15px">Toys, Collectibles & Kids Goods — Also Available On Request</p><div style="text-align:center;margin-top:12px"><a class="cta-btn" style="background:#EA580C" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20Toys">Order Toys On WhatsApp →</a></div></div>
 </section>
 
-<section id="about" class="about">
-<div class="container about-grid">
-<div><h2>About <span style="color:#141414">AbTek</span></h2><p>AbTek is a trusted online store based in <b>Saki, Oyo State</b>. We started with one simple goal: make it easy for people in Saki and all over Nigeria to buy quality goods online and import products from abroad without being scammed or overcharged.</p><p>Whether you want a single item or you want to start your own business by importing in bulk, we handle sourcing, payment, shipping and delivery for you.</p><p><b>Why customers trust AbTek:</b> Transparent pricing, fast response on WhatsApp, real pictures, and delivery you can track.</p>
-<div class="stats"><div class="stat"><b>500+</b>Happy Customers</div><div class="stat"><b>1000+</b>Orders Delivered</div><div class="stat"><b>36 States</b>Nationwide</div></div>
-</div>
-<div style="background:#fff;color:#111;border-radius:20px;padding:25px">
-<h3 style="margin-bottom:12px">How Importation Works</h3>
-<p><b>1.</b> Send us product picture / link on WhatsApp</p>
-<p><b>2.</b> We give you total price (product + shipping)</p>
-<p><b>3.</b> You pay & we order for you</p>
-<p><b>4.</b> We track & deliver to your doorstep</p>
-<a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20explain%20importation%20to%20me">Start Importing Today →</a>
-</div>
-</div>
-</section>
+<section id="about" class="about"><div class="container about-grid"><div><h2>About AbTek Mall</h2><p>AbTek Mall is a trusted online store based in <b>Saki, Oyo State</b>. We make it easy to buy quality goods online and import products from abroad without being scammed or overcharged.</p><p><b>Why customers trust AbTek Mall:</b> Transparent pricing, fast response on WhatsApp, real pictures, and delivery you can track.</p><div class="stats"><div class="stat"><b>500+</b>Happy Customers</div><div class="stat"><b>1000+</b>Orders Delivered</div><div class="stat"><b>36 States</b>Nationwide</div></div></div><div style="background:#fff;color:#111;border-radius:20px;padding:25px"><h3 style="margin-bottom:12px">How Importation Works</h3><p><b>1.</b> Send product picture / link on WhatsApp</p><p><b>2.</b> We give you total price</p><p><b>3.</b> You pay & we order for you</p><p><b>4.</b> We track & deliver to you</p><a class="order-btn" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20explain%20importation%20to%20me">Start Importing Today →</a></div></div></section>
 
 <section id="testimonials">
 <div class="container">
-<div class="section-title"><h2>What Our <span>Customers Say</span></h2><p>Real reviews from real customers in Saki and beyond.</p></div>
+<div class="section-title"><h2>Why People <span>Trust AbTek Mall</span></h2><p>No fake reviews. Just how we work, every time.</p></div>
 <div class="testi-grid">
-<div class="testi"><p>"I ordered a phone from AbTek and it arrived exactly as described. Very honest seller, I will order again."</p><b>— Adebayo M.</b><br><small>⭐⭐⭐⭐⭐ • Saki</small></div>
-<div class="testi"><p>"AbTek helped me import phone accessories from China for my business. Shipping was fast and the price was fair. Highly recommended."</p><b>— Fatima A.</b><br><small>⭐⭐⭐⭐⭐ • Ibadan</small></div>
-<div class="testi"><p>"I sent a picture of what I wanted, they found it and delivered in days. Best online vendor I have used."</p><b>— Chiamaka O.</b><br><small>⭐⭐⭐⭐⭐ • Lagos</small></div>
+<div class="testi"><p style="font-size:28px;">💬</p><h3>Fast Reply on WhatsApp</h3><p>We reply fast, give you real price, and answer all your questions before you pay. No stress.</p></div>
+<div class="testi"><p style="font-size:28px;">📸</p><h3>Real Pictures Before You Pay</h3><p>We send you the real picture / link of the product from the supplier, so you know exactly what you are buying.</p></div>
+<div class="testi"><p style="font-size:28px;">🚚</p><h3>Delivery You Can Track</h3><p>From China to Saki, we update you on your order until it reaches your doorstep. You are never left in the dark.</p></div>
+</div>
+<div style="text-align:center; margin-top:25px;">
+<a href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20ask%20about%20a%20product" style="background:#141414; color:#fff; padding:14px 24px; border-radius:30px; font-weight:800; display:inline-block;">Chat With Us To See How We Work →</a>
 </div>
 </div>
 </section>
 
-<section id="contact">
-<div class="container">
-<div class="section-title"><h2>Contact <span>AbTek</span></h2><p>Have a question, want to order, or want to import? Message us now.</p></div>
-<div class="contact-grid">
-<div class="contact-box">
-<h3>📍 Get In Touch</h3>
-<p><b>💬 WhatsApp:</b> 0813 128 1589</p>
-<p><b>📞 Call:</b> <a href="tel:+2349133488570" style="color:#EA580C;font-weight:800">0913 348 8570</a></p>
-<p><b>📍 Location:</b> Saki, Oyo State, Nigeria</p>
-<p><b>🕒 Working Hours:</b> Mon - Sun, 7am - 11pm</p>
-<p><b>🚚 Delivery:</b> Saki (Same Day) • Oyo State (1-2 Days) • Nationwide (2-4 Days)</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
-<a class="cta-btn" style="background:#25D366" href="https://wa.me/2348131281589">💬 Chat on WhatsApp</a>
-<a class="cta-btn" href="tel:+2349133488570">📞 Call Now</a>
-</div>
-</div>
-<div class="contact-box">
-<h3>Send Us A Message</h3>
-<form onsubmit="window.location.href='https://wa.me/2348131281589?text='+encodeURIComponent('Name: '+this.name.value+' | Message: '+this.msg.value);return false;">
-<input name="name" placeholder="Your Name" required>
-<input name="phone" placeholder="Your Phone Number" required>
-<select><option>What do you want?</option><option>Buy a Product</option><option>Import a Product</option><option>Product Sourcing</option><option>Other Question</option></select>
-<textarea name="msg" rows="3" placeholder="Type your message..." required></textarea>
-<button class="submit-btn" type="submit">Send via WhatsApp →</button>
-</form>
-</div>
-</div>
-</div>
-</section>
+<section id="contact"><div class="container"><div class="section-title"><h2 style="color:#fff">Contact AbTek Mall</h2><p style="color:#fff">Have a question? Message us now.</p></div><div class="contact-grid"><div class="contact-box"><h3>📍 Get In Touch</h3><p><b>💬 WhatsApp:</b> 0813 128 1589</p><p><b>📞 Call:</b> <a href="tel:+2349133488570" style="color:#EA580C;font-weight:800">0913 348 8570</a></p><p><b>📍 Location:</b> Saki, Oyo State, Nigeria</p><p><b>🕒 Hours:</b> Mon - Sun, 7am - 11pm</p><p><b>🚚 Delivery:</b> Saki (Same Day) • Oyo (1-2 Days) • Nationwide (2-4 Days)</p><div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><a class="cta-btn" style="background:#25D366" href="https://wa.me/2348131281589">💬 Chat on WhatsApp</a><a class="cta-btn" href="tel:+2349133488570">📞 Call Now</a></div></div><div class="contact-box"><h3>Send Us A Message</h3><form onsubmit="window.location.href='https://wa.me/2348131281589?text='+encodeURIComponent('Name: '+this.name.value+' | Message: '+this.msg.value);return false;"><input name="name" placeholder="Your Name" required><input name="phone" placeholder="Your Phone Number" required><select><option>What do you want?</option><option>Buy a Product</option><option>Import a Product</option><option>Product Sourcing</option><option>Other Question</option></select><textarea name="msg" rows="3" placeholder="Type your message..." required></textarea><button class="submit-btn" type="submit">Send via WhatsApp →</button></form></div></div></div></section>
 
-<footer>
-<img src="logo.png" alt="AbTek Logo" class="footer-logo"><br>
-<b>AbTek</b> • Based in Saki, Oyo State, Nigeria<br>WhatsApp: 0813 128 1589 • Call: 0913 348 8570<br>© 2026 AbTek. All Rights Reserved. Shop Smart. Import Easy.</footer>
+<footer><img src="logo.png" alt="AbTek Mall Logo" class="footer-logo"><br><b>AbTek Mall</b> • Saki, Oyo State, Nigeria<br>WhatsApp: 0813 128 1589 • Call: 0913 348 8570<br>© 2026 AbTek Mall. All Rights Reserved.</footer>
 
-<a class="whatsapp-float" href="https://wa.me/2348131281589?text=Hello%20AbTek,%20I%20want%20to%20make%20an%20order" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+<a class="whatsapp-float" href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20make%20an%20order" target="_blank">💬</a>
+
+<nav class="bottom-nav">
+<a href="#home" class="active"> <span>🏠</span> Home </a>
+<a href="#products"> <span>🛍️</span> Shop </a>
+<a href="#search1688Box"> <span>🔍</span> Search </a>
+<a href="https://wa.me/2348131281589?text=Hello%20AbTek%20Mall,%20I%20want%20to%20import"> <span>📦</span> Import </a>
+<a href="https://wa.me/2348131281589"> <span>💬</span> Chat </a>
+</nav>
 
 <script>
-function toggleMenu(){
-  document.getElementById('navLinks').classList.toggle('active');
-}
-function closeMenu(){
-  document.getElementById('navLinks').classList.remove('active');
-}
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('active')}
+function closeMenu(){document.getElementById('navLinks').classList.remove('active')}
+function searchUniversal(){var v=document.getElementById('link1688').value.trim();var store=document.getElementById('storeSelect').value;if(!v){alert('Please paste link or type product name');return}if(v.includes('http')||v.includes('.com')||v.includes('.cn')){if(!v.startsWith('http'))v='https://'+v;window.open(v,'_blank');return}var urls={'1688':'https://s.1688.com/selloffer/offer_search.htm?keywords=','alibaba':'https://www.alibaba.com/trade/search?SearchText=','aliexpress':'https://www.aliexpress.com/wholesale?SearchText=','taobao':'https://s.taobao.com/search?q=','pinduoduo':'https://www.pinduoduo.com/search?search_key=','shein':'https://www.shein.com/search?searchwords=','temu':'https://www.temu.com/search_result.html?search_key=','amazon':'https://www.amazon.com/s?k=','jumia':'https://www.jumia.com.ng/catalog/?q='};window.open(urls[store]+encodeURIComponent(v),'_blank')}
+function search1688(){searchUniversal()}
+function sendWhatsApp(){var v=document.getElementById('link1688').value.trim();if(!v){alert('Please paste link or type product name');return}window.open('https://wa.me/2348131281589?text='+encodeURIComponent('Hello AbTek Mall, I want price for this product: '+v),'_blank')}
+function filterCat(cat,btn){document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('#productGrid .card').forEach(c=>{c.style.display=(cat==='all'||c.dataset.cat===cat)?'block':'none'})}
+function calcNaira(){var y=parseFloat(document.getElementById('yuanPrice').value)||0;var r=parseFloat(document.getElementById('rate').value)||260;var s=parseFloat(document.getElementById('shipping').value)||0;var total=y*r+s;var el=document.getElementById('nairaResult');if(y<=0){el.textContent='Enter price to see Naira price';return}el.innerHTML='Price × ₦'+r+' + ₦'+s.toLocaleString()+' shipping = <span style="color:#FFB84D;font-size:20px;">₦'+Math.round(total).toLocaleString()+'</span>'}
+function sendCalcWhatsApp(){var y=document.getElementById('yuanPrice').value;var r=document.getElementById('rate').value;var s=document.getElementById('shipping').value;if(!y){alert('Enter price first');return}var total=(parseFloat(y)*parseFloat(r)+parseFloat(s));window.open('https://wa.me/2348131281589?text='+encodeURIComponent('Hello AbTek Mall, price is '+y+' at rate ₦'+r+' + shipping ₦'+s+' = Total ₦'+Math.round(total).toLocaleString()+'. Please confirm price.'),'_blank')}
+function previewPhoto(input){if(input.files&&input.files[0]){var reader=new FileReader();reader.onload=function(e){var img=document.getElementById('photoPreview');img.src=e.target.result;img.style.display='block';document.getElementById('photoActions').style.display='block'};reader.readAsDataURL(input.files[0])}}
+function searchPhotoLens(){alert('Google Lens will open. Tap the camera / upload icon and choose the same photo to find it.');window.open('https://lens.google.com/','_blank')}
+function sendPhotoWhatsApp(){window.open('https://wa.me/2348131281589?text='+encodeURIComponent('Hello AbTek Mall, I want price for this product in the photo. I will attach the photo now.'),'_blank')}
+let deferredPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;document.getElementById('installBanner').style.display='flex'});document.getElementById('installBtn').onclick=async()=>{if(deferredPrompt){deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;document.getElementById('installBanner').style.display='none'}};
+document.querySelectorAll('.bottom-nav a').forEach(a=>{a.addEventListener('click',()=>{document.querySelectorAll('.bottom-nav a').forEach(x=>x.classList.remove('active'));a.classList.add('active')})});
 </script>
-
 </body>
 </html>
